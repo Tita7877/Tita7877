@@ -21,6 +21,11 @@
   <a href="https://github.com/Tita7877/desktop-tutorial/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/Tita7877/desktop-tutorial?style=for-the-badge&color=818cf8&label=Release"></a>
 </p>
 
+<p align="center">
+  <img alt="Stars" src="https://img.shields.io/github/stars/Tita7877/desktop-tutorial?style=for-the-badge&color=22d3ee&label=Stars">
+  <img alt="Downloads" src="https://img.shields.io/github/downloads/Tita7877/desktop-tutorial/total?style=for-the-badge&color=818cf8&label=Downloads">
+</p>
+
 ---
 
 ## 🐧 TitaVpnCL
