@@ -81,4 +81,6 @@
 - **Лендинг:** https://tita7877.github.io/desktop-tutorial/
 - **Документация:** https://github.com/Tita7877/desktop-tutorial/tree/main/docs
 
+<p align="center">⭐ Если TitaVpnCL полезен — поставьте звезду репозиторию.</p>
+
 <p align="center"><sub>Сделано с пингвином 🐧 · GPL-3.0</sub></p>
